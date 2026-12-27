@@ -29,8 +29,8 @@ jobs:
 
       - name: Install Android packages
         run: |
-          yes | sdkmanager --licenses
-          sdkmanager "platforms;android-34" \
+          yes | /usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager --licenses
+          /usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager "platforms;android-34" \
             "build-tools;34.0.0" \
             "ndk;26.2.11394342" \
             "cmake;3.22.1"

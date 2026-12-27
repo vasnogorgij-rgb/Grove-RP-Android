@@ -1,23 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/loadingapp">
+    android:background="@drawable/grove_home_background">
 
-    <!-- TOP BAR: Nickname Box (Start Corner) -->
     <LinearLayout
         android:id="@+id/layout_nickname"
         android:layout_width="wrap_content"
-        android:layout_height="@dimen/top_bar_height"
-        android:layout_marginStart="@dimen/margin_screen_edge"
-        android:layout_marginTop="@dimen/top_bar_margin_top"
-        android:background="@drawable/pill_translucent_bg"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/grove_panel_bg"
         android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingEnd="8dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="4dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
@@ -28,181 +27,179 @@
             android:ellipsize="end"
             android:fontFamily="@font/montserrat_semibold"
             android:hint="@string/home_nickname_hint"
-            android:maxWidth="160dp"
+            android:maxWidth="125dp"
             android:singleLine="true"
-            android:textColor="@color/text_primary"
-            android:textColorHint="@color/text_muted"
-            android:textSize="14sp" />
+            android:textColor="#FFFFFF"
+            android:textColorHint="#91A995"
+            android:textSize="13sp"/>
 
         <ImageButton
             android:id="@+id/btn_edit_nickname"
-            android:layout_width="@dimen/top_bar_height"
-            android:layout_height="@dimen/top_bar_height"
+            android:layout_width="42dp"
+            android:layout_height="48dp"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="@string/desc_edit_nick"
             android:scaleType="centerInside"
-            android:src="@drawable/ic_pencil_edit" />
+            android:src="@drawable/ic_pencil_edit"/>
     </LinearLayout>
 
-    <!-- TOP BAR: Settings / Menu Button (End Corner) -->
     <LinearLayout
         android:id="@+id/btn_settings"
         android:layout_width="wrap_content"
-        android:layout_height="@dimen/top_bar_height"
-        android:layout_marginTop="@dimen/top_bar_margin_top"
-        android:layout_marginEnd="@dimen/margin_screen_edge"
-        android:background="@drawable/pill_translucent_bg"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/grove_panel_bg"
         android:clickable="true"
-        android:contentDescription="@string/desc_settings"
         android:focusable="true"
-        android:gravity="center_vertical"
+        android:gravity="center"
         android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
         <ImageView
-            android:layout_width="22dp"
-            android:layout_height="22dp"
-            android:layout_marginEnd="8dp"
-            android:src="@drawable/ic_menu_gear" />
+            android:layout_width="21dp"
+            android:layout_height="21dp"
+            android:layout_marginEnd="7dp"
+            android:src="@drawable/ic_menu_gear"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="@font/montserrat_bold"
             android:text="@string/home_menu"
-            android:textColor="@color/text_primary"
-            android:textSize="14sp" />
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"/>
     </LinearLayout>
 
-    <!-- TOP BAR: Status Card (Centered Horizontally Between Nickname and Menu) -->
     <LinearLayout
         android:id="@+id/card_game_data"
         android:layout_width="wrap_content"
-        android:layout_height="@dimen/top_bar_height"
-        android:layout_marginStart="@dimen/margin_standard"
-        android:layout_marginEnd="@dimen/margin_standard"
-        android:background="@drawable/pill_translucent_bg"
-        android:clickable="false"
-        android:contentDescription="@string/desc_data_status"
+        android:layout_height="42dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/grove_panel_bg"
         android:gravity="center"
         android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingEnd="18dp"
-        app:layout_constrainedWidth="true"
-        app:layout_constraintWidth_max="@dimen/status_card_max_width"
-        app:layout_constraintBottom_toBottomOf="@+id/layout_nickname"
-        app:layout_constraintEnd_toStartOf="@+id/btn_settings"
-        app:layout_constraintHorizontal_bias="0.5"
-        app:layout_constraintStart_toEndOf="@+id/layout_nickname"
-        app:layout_constraintTop_toTopOf="@+id/layout_nickname">
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_nickname">
 
         <ImageView
             android:id="@+id/iv_status_icon"
-            android:layout_width="@dimen/status_icon_size"
-            android:layout_height="@dimen/status_icon_size"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
             android:layout_marginEnd="8dp"
-            android:src="@drawable/ic_data_complete" />
+            android:src="@drawable/ic_data_complete"/>
 
         <TextView
             android:id="@+id/tv_status_desc"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:ellipsize="end"
             android:fontFamily="@font/montserrat_semibold"
             android:singleLine="true"
             android:text="@string/home_data_complete"
-            android:textColor="@color/status_text_color"
-            android:textSize="13sp" />
+            android:textColor="#30FF2A"
+            android:textSize="12sp"/>
     </LinearLayout>
 
-    <!-- MISSING STATE BUTTON: Directly Below Top Bar Centered Under Status Card -->
     <Button
         android:id="@+id/btn_download_data"
         android:layout_width="wrap_content"
         android:layout_height="@dimen/download_btn_height"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="6dp"
         android:background="@drawable/btn_download_green_selector"
         android:fontFamily="@font/montserrat_bold"
         android:paddingStart="16dp"
         android:paddingEnd="16dp"
         android:text="@string/home_download_prompt"
-        android:textColor="@color/btn_download_text_dark"
+        android:textColor="#061006"
         android:textSize="12sp"
         android:visibility="gone"
-        app:layout_constraintEnd_toEndOf="@+id/card_game_data"
-        app:layout_constraintStart_toStartOf="@+id/card_game_data"
-        app:layout_constraintTop_toBottomOf="@+id/card_game_data" />
+        app:layout_constraintEnd_toEndOf="@id/card_game_data"
+        app:layout_constraintStart_toStartOf="@id/card_game_data"
+        app:layout_constraintTop_toBottomOf="@id/card_game_data"/>
 
-    <!-- LEFT / START LINK RAIL -->
+    <ImageView
+        android:id="@+id/iv_grove_logo"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:contentDescription="GROVE RP"
+        android:scaleType="fitCenter"
+        android:src="@drawable/grove_logo"
+        app:layout_constraintBottom_toTopOf="@id/btn_play"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/card_game_data"
+        app:layout_constraintVertical_bias="0.45"
+        app:layout_constraintWidth_max="390dp"/>
+
     <LinearLayout
         android:id="@+id/layout_social_rail"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="@dimen/margin_screen_edge"
+        android:layout_marginBottom="16dp"
         android:gravity="center"
-        android:orientation="vertical"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/btn_play"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
 
-        <!-- Telegram -->
         <ImageButton
             android:id="@+id/btn_social_telegram"
-            android:layout_width="@dimen/social_btn_size"
-            android:layout_height="@dimen/social_btn_size"
-            android:layout_marginBottom="12dp"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="10dp"
             android:background="@drawable/btn_round_social_bg"
             android:contentDescription="@string/desc_telegram"
-            android:padding="10dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/telegram" />
+            android:padding="9dp"
+            android:src="@drawable/telegram"/>
 
-        <!-- Soroush (using instagram.png icon) -->
         <ImageButton
             android:id="@+id/btn_social_soroush"
-            android:layout_width="@dimen/social_btn_size"
-            android:layout_height="@dimen/social_btn_size"
-            android:layout_marginBottom="12dp"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="10dp"
             android:background="@drawable/btn_round_social_bg"
             android:contentDescription="@string/desc_soroush"
-            android:padding="11dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/instagram" />
+            android:padding="9dp"
+            android:src="@drawable/instagram"/>
 
-        <!-- Aparat -->
         <ImageButton
             android:id="@+id/btn_social_aparat"
-            android:layout_width="@dimen/social_btn_size"
-            android:layout_height="@dimen/social_btn_size"
-            android:layout_marginBottom="12dp"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="10dp"
             android:background="@drawable/btn_round_social_bg"
             android:contentDescription="@string/desc_aparat"
-            android:padding="10dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/icon_aparat" />
+            android:padding="9dp"
+            android:src="@drawable/icon_aparat"/>
 
-        <!-- Website -->
         <ImageButton
             android:id="@+id/btn_social_website"
-            android:layout_width="@dimen/social_btn_size"
-            android:layout_height="@dimen/social_btn_size"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
             android:background="@drawable/btn_round_social_bg"
             android:contentDescription="@string/desc_website"
-            android:padding="11dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/ic_icon_web_1" />
+            android:padding="9dp"
+            android:src="@drawable/ic_icon_web_1"/>
     </LinearLayout>
 
-    <!-- BOTTOM: Primary Play Button -->
     <LinearLayout
         android:id="@+id/btn_play"
-        android:layout_width="260dp"
-        android:layout_height="@dimen/btn_play_min_height"
-        android:layout_marginBottom="@dimen/margin_screen_edge"
-        android:background="@drawable/btn_amber_selector"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/grove_play_bg"
         android:clickable="true"
         android:contentDescription="@string/desc_play"
         android:focusable="true"
@@ -213,25 +210,25 @@
         app:layout_constraintStart_toStartOf="parent">
 
         <ImageView
-            android:layout_width="22dp"
-            android:layout_height="22dp"
-            android:layout_marginEnd="8dp"
-            android:src="@drawable/ic_play_arrow" />
+            android:layout_width="23dp"
+            android:layout_height="23dp"
+            android:layout_marginEnd="9dp"
+            android:src="@drawable/ic_play_arrow"
+            android:tint="#061006"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="@font/montserrat_bold"
-            android:text="@string/home_play"
-            android:textColor="#14091F"
-            android:textSize="17sp" />
+            android:text="ИГРАТЬ"
+            android:textColor="#061006"
+            android:textSize="18sp"/>
     </LinearLayout>
 
-    <!-- Optional compatibility container (kept hidden) -->
     <FrameLayout
         android:id="@+id/fragment_place"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:visibility="gone" />
+        android:visibility="gone"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

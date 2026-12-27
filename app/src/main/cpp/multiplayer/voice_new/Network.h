@@ -2,8 +2,8 @@
 
 #include <deque>
 #include <atomic>
-#include "../vendor/RakNet/BitStream.h"
-#include "../vendor/RakNet/RakClient.h"
+#include "../vendor/raknet/BitStream.h"
+#include "../vendor/raknet/RakClient.h"
 
 #include "include/SPSCQueue.h"
 

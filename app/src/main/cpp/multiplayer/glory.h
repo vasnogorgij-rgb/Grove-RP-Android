@@ -4,8 +4,8 @@
 
 struct Glory
 {
-    std::string szHost = "play.glory-rp.ir";
-    int iPort = 7777;
+    std::string szHost = "188.127.241.8";
+    int iPort = 6220;
 };
 
 inline Glory GetGlory()

@@ -9,7 +9,7 @@ public final class Server {
     private String ip = "";
 
     @SerializedName("port")
-    private Integer port = 7777;
+    private Integer port = 6220;
 
     @SerializedName("id")
     private Integer id;

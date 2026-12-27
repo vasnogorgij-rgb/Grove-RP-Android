@@ -17,8 +17,8 @@ public class Links {
     public static final String SITE = "https://glory-rp.ir";
     public static final String WEBSITE = SITE;
     public static final String FORUM = "https://forum.glory-rp.ir";
-    public static final String SERVER_IP = "play.glory-rp.ir";
-    public static final int SERVER_PORT = 7777;
+    public static final String SERVER_IP = "188.127.241.8";
+    public static final int SERVER_PORT = 6220;
 
     @SerializedName("URL_CLIENT")
     private String URL_CLIENT;
